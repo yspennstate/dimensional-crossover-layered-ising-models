@@ -1,0 +1,1443 @@
+{
+  "labels": {
+    "all": [
+      "17",
+      "39",
+      "section.17"
+    ],
+    "asym": [
+      "16",
+      "37",
+      "section.16"
+    ],
+    "bilayer": [
+      "6",
+      "11",
+      "section.6"
+    ],
+    "blocks": [
+      "5",
+      "10",
+      "section.5"
+    ],
+    "d:L1002": [
+      "11.2",
+      "26",
+      "section*.75"
+    ],
+    "d:L1041": [
+      "11.3",
+      "27",
+      "section*.76"
+    ],
+    "d:L1065": [
+      "11.3",
+      "27",
+      "section*.77"
+    ],
+    "d:L1103": [
+      "12",
+      "28",
+      "section*.78"
+    ],
+    "d:L1106": [
+      "17",
+      "28",
+      "section*.79"
+    ],
+    "d:L1125": [
+      "12",
+      "28",
+      "section*.80"
+    ],
+    "d:L1136": [
+      "12",
+      "29",
+      "section*.81"
+    ],
+    "d:L114": [
+      "1.1",
+      "2",
+      "section*.8"
+    ],
+    "d:L1144": [
+      "12",
+      "29",
+      "section*.82"
+    ],
+    "d:L1163": [
+      "13",
+      "30",
+      "section*.83"
+    ],
+    "d:L1168": [
+      "13",
+      "30",
+      "section*.84"
+    ],
+    "d:L1174": [
+      "13",
+      "30",
+      "section*.85"
+    ],
+    "d:L1177": [
+      "18",
+      "30",
+      "section*.86"
+    ],
+    "d:L1188": [
+      "13",
+      "30",
+      "section*.87"
+    ],
+    "d:L1191": [
+      "13.1",
+      "30",
+      "section*.88"
+    ],
+    "d:L1197": [
+      "13.1",
+      "31",
+      "section*.89"
+    ],
+    "d:L1207": [
+      "13.1",
+      "31",
+      "section*.90"
+    ],
+    "d:L1219": [
+      "13.2",
+      "31",
+      "section*.91"
+    ],
+    "d:L1229": [
+      "13.2",
+      "32",
+      "section*.92"
+    ],
+    "d:L123": [
+      "1.2",
+      "3",
+      "section*.9"
+    ],
+    "d:L1241": [
+      "13.3",
+      "32",
+      "section*.93"
+    ],
+    "d:L1247": [
+      "13.3",
+      "32",
+      "section*.94"
+    ],
+    "d:L1259": [
+      "13.3",
+      "32",
+      "section*.95"
+    ],
+    "d:L1286": [
+      "13.4",
+      "33",
+      "section*.96"
+    ],
+    "d:L1297": [
+      "14",
+      "33",
+      "section*.97"
+    ],
+    "d:L1310": [
+      "19",
+      "34",
+      "section*.98"
+    ],
+    "d:L1320": [
+      "14",
+      "34",
+      "section*.99"
+    ],
+    "d:L1348": [
+      "14",
+      "34",
+      "section*.100"
+    ],
+    "d:L1378": [
+      "20",
+      "34",
+      "section*.101"
+    ],
+    "d:L1390": [
+      "14",
+      "35",
+      "section*.102"
+    ],
+    "d:L1399": [
+      "14",
+      "35",
+      "section*.103"
+    ],
+    "d:L1431": [
+      "14.1",
+      "35",
+      "section*.104"
+    ],
+    "d:L1440": [
+      "14.1",
+      "35",
+      "section*.105"
+    ],
+    "d:L1476": [
+      "21",
+      "36",
+      "section*.106"
+    ],
+    "d:L1485": [
+      "15",
+      "36",
+      "section*.107"
+    ],
+    "d:L1494": [
+      "22",
+      "36",
+      "section*.108"
+    ],
+    "d:L1503": [
+      "22",
+      "36",
+      "section*.109"
+    ],
+    "d:L1510": [
+      "15.1",
+      "37",
+      "section*.110"
+    ],
+    "d:L1514": [
+      "15.1",
+      "37",
+      "section*.111"
+    ],
+    "d:L1521": [
+      "15.1",
+      "37",
+      "section*.112"
+    ],
+    "d:L1535": [
+      "16",
+      "37",
+      "section*.113"
+    ],
+    "d:L1540": [
+      "16",
+      "37",
+      "section*.114"
+    ],
+    "d:L1551": [
+      "23",
+      "38",
+      "section*.115"
+    ],
+    "d:L1555": [
+      "16",
+      "38",
+      "section*.116"
+    ],
+    "d:L1576": [
+      "24",
+      "38",
+      "section*.117"
+    ],
+    "d:L1587": [
+      "16",
+      "39",
+      "section*.118"
+    ],
+    "d:L1591": [
+      "17",
+      "39",
+      "section*.119"
+    ],
+    "d:L1597": [
+      "17",
+      "39",
+      "section*.120"
+    ],
+    "d:L1608": [
+      "17",
+      "39",
+      "section*.121"
+    ],
+    "d:L1615": [
+      "26",
+      "39",
+      "section*.122"
+    ],
+    "d:L1620": [
+      "26",
+      "39",
+      "section*.123"
+    ],
+    "d:L1634": [
+      "18",
+      "40",
+      "section*.124"
+    ],
+    "d:L1643": [
+      "18",
+      "40",
+      "section*.125"
+    ],
+    "d:L1646": [
+      "27",
+      "40",
+      "section*.126"
+    ],
+    "d:L1668": [
+      "19",
+      "41",
+      "section*.127"
+    ],
+    "d:L1670": [
+      "19",
+      "41",
+      "section*.128"
+    ],
+    "d:L1682": [
+      "19",
+      "41",
+      "section*.129"
+    ],
+    "d:L1688": [
+      "19",
+      "42",
+      "section*.130"
+    ],
+    "d:L1698": [
+      "19",
+      "42",
+      "section*.131"
+    ],
+    "d:L1708": [
+      "20",
+      "42",
+      "section*.132"
+    ],
+    "d:L171": [
+      "1.4",
+      "4",
+      "section*.10"
+    ],
+    "d:L1719": [
+      "20",
+      "42",
+      "section*.133"
+    ],
+    "d:L172": [
+      "1.4",
+      "5",
+      "section*.11"
+    ],
+    "d:L1743": [
+      "30",
+      "43",
+      "section*.134"
+    ],
+    "d:L1767": [
+      "20",
+      "43",
+      "section*.135"
+    ],
+    "d:L1793": [
+      "20",
+      "43",
+      "section*.136"
+    ],
+    "d:L180": [
+      "3",
+      "5",
+      "section*.12"
+    ],
+    "d:L1805": [
+      "20",
+      "43",
+      "section*.137"
+    ],
+    "d:L1827": [
+      "20",
+      "44",
+      "section*.138"
+    ],
+    "d:L1837": [
+      "20",
+      "44",
+      "section*.139"
+    ],
+    "d:L184": [
+      "3",
+      "5",
+      "section*.13"
+    ],
+    "d:L1856": [
+      "20",
+      "44",
+      "section*.140"
+    ],
+    "d:L186": [
+      "3",
+      "5",
+      "section*.14"
+    ],
+    "d:L1863": [
+      "20",
+      "44",
+      "section*.141"
+    ],
+    "d:L1878": [
+      "20",
+      "44",
+      "section*.142"
+    ],
+    "d:L1886": [
+      "20",
+      "45",
+      "section*.143"
+    ],
+    "d:L189": [
+      "4",
+      "5",
+      "section*.15"
+    ],
+    "d:L202": [
+      "2",
+      "5",
+      "section*.16"
+    ],
+    "d:L211": [
+      "2",
+      "5",
+      "section*.17"
+    ],
+    "d:L220": [
+      "2.1",
+      "6",
+      "section*.18"
+    ],
+    "d:L224": [
+      "2.1",
+      "6",
+      "section*.19"
+    ],
+    "d:L243": [
+      "3",
+      "6",
+      "section*.20"
+    ],
+    "d:L253": [
+      "5",
+      "7",
+      "section*.21"
+    ],
+    "d:L267": [
+      "6",
+      "7",
+      "section*.22"
+    ],
+    "d:L276": [
+      "3",
+      "7",
+      "section*.23"
+    ],
+    "d:L287": [
+      "3",
+      "8",
+      "section*.24"
+    ],
+    "d:L328": [
+      "4",
+      "9",
+      "section*.25"
+    ],
+    "d:L331": [
+      "7",
+      "9",
+      "section*.26"
+    ],
+    "d:L335": [
+      "4",
+      "9",
+      "section*.27"
+    ],
+    "d:L342": [
+      "4",
+      "9",
+      "section*.28"
+    ],
+    "d:L357": [
+      "8",
+      "9",
+      "section*.29"
+    ],
+    "d:L368": [
+      "4",
+      "10",
+      "section*.30"
+    ],
+    "d:L382": [
+      "5",
+      "10",
+      "section*.31"
+    ],
+    "d:L387": [
+      "5",
+      "10",
+      "section*.32"
+    ],
+    "d:L397": [
+      "5",
+      "11",
+      "section*.33"
+    ],
+    "d:L413": [
+      "6.1",
+      "11",
+      "section*.34"
+    ],
+    "d:L417": [
+      "6.1",
+      "11",
+      "section*.35"
+    ],
+    "d:L462": [
+      "6.2",
+      "12",
+      "section*.36"
+    ],
+    "d:L465": [
+      "10",
+      "12",
+      "section*.37"
+    ],
+    "d:L479": [
+      "6.2",
+      "13",
+      "section*.38"
+    ],
+    "d:L50": [
+      "1",
+      "1",
+      "section*.1"
+    ],
+    "d:L503": [
+      "6.3",
+      "14",
+      "section*.39"
+    ],
+    "d:L505": [
+      "6.3",
+      "14",
+      "section*.40"
+    ],
+    "d:L535": [
+      "7",
+      "15",
+      "section*.41"
+    ],
+    "d:L539": [
+      "7",
+      "15",
+      "section*.42"
+    ],
+    "d:L556": [
+      "7",
+      "16",
+      "section*.43"
+    ],
+    "d:L57": [
+      "1",
+      "1",
+      "section*.2"
+    ],
+    "d:L577": [
+      "8.1",
+      "16",
+      "section*.44"
+    ],
+    "d:L581": [
+      "8.1",
+      "16",
+      "section*.45"
+    ],
+    "d:L586": [
+      "8.1",
+      "17",
+      "section*.46"
+    ],
+    "d:L588": [
+      "8.1",
+      "17",
+      "section*.47"
+    ],
+    "d:L595": [
+      "8.1",
+      "17",
+      "section*.48"
+    ],
+    "d:L597": [
+      "8.1",
+      "17",
+      "section*.49"
+    ],
+    "d:L604": [
+      "8.1",
+      "17",
+      "section*.50"
+    ],
+    "d:L612": [
+      "8.1",
+      "17",
+      "section*.51"
+    ],
+    "d:L618": [
+      "8.2",
+      "18",
+      "section*.52"
+    ],
+    "d:L651": [
+      "12",
+      "19",
+      "section*.53"
+    ],
+    "d:L67": [
+      "1",
+      "1",
+      "section*.3"
+    ],
+    "d:L670": [
+      "9",
+      "19",
+      "section*.54"
+    ],
+    "d:L679": [
+      "9",
+      "19",
+      "section*.55"
+    ],
+    "d:L690": [
+      "9",
+      "20",
+      "section*.56"
+    ],
+    "d:L718": [
+      "9",
+      "20",
+      "section*.57"
+    ],
+    "d:L73": [
+      "1",
+      "2",
+      "section*.4"
+    ],
+    "d:L733": [
+      "9",
+      "21",
+      "section*.58"
+    ],
+    "d:L750": [
+      "10",
+      "21",
+      "section*.59"
+    ],
+    "d:L758": [
+      "13",
+      "21",
+      "section*.60"
+    ],
+    "d:L76": [
+      "2",
+      "2",
+      "section*.5"
+    ],
+    "d:L763": [
+      "10",
+      "22",
+      "section*.61"
+    ],
+    "d:L773": [
+      "10",
+      "22",
+      "section*.62"
+    ],
+    "d:L775": [
+      "10",
+      "22",
+      "section*.63"
+    ],
+    "d:L784": [
+      "10",
+      "22",
+      "section*.64"
+    ],
+    "d:L790": [
+      "10",
+      "23",
+      "section*.65"
+    ],
+    "d:L80": [
+      "2",
+      "2",
+      "section*.6"
+    ],
+    "d:L800": [
+      "10",
+      "23",
+      "section*.66"
+    ],
+    "d:L823": [
+      "10",
+      "24",
+      "section*.67"
+    ],
+    "d:L835": [
+      "15",
+      "24",
+      "section*.68"
+    ],
+    "d:L845": [
+      "11",
+      "24",
+      "section*.69"
+    ],
+    "d:L858": [
+      "11.1",
+      "25",
+      "section*.70"
+    ],
+    "d:L86": [
+      "2",
+      "2",
+      "section*.7"
+    ],
+    "d:L917": [
+      "11.1",
+      "25",
+      "section*.71"
+    ],
+    "d:L922": [
+      "11.1",
+      "25",
+      "section*.72"
+    ],
+    "d:L966": [
+      "16",
+      "26",
+      "section*.73"
+    ],
+    "d:L979": [
+      "11.2",
+      "26",
+      "section*.74"
+    ],
+    "geometry": [
+      "20",
+      "42",
+      "section.20"
+    ],
+    "ghostselection": [
+      "11",
+      "24",
+      "section.11"
+    ],
+    "local": [
+      "10",
+      "21",
+      "section.10"
+    ],
+    "magproof": [
+      "7",
+      "15",
+      "section.7"
+    ],
+    "mass": [
+      "3",
+      "6",
+      "section.3"
+    ],
+    "oscsection": [
+      "15",
+      "36",
+      "section.15"
+    ],
+    "pairs": [
+      "8",
+      "16",
+      "section.8"
+    ],
+    "planar": [
+      "2",
+      "5",
+      "section.2"
+    ],
+    "plasma": [
+      "13",
+      "30",
+      "section.13"
+    ],
+    "reduce": [
+      "14",
+      "33",
+      "section.14"
+    ],
+    "scaling": [
+      "9",
+      "18",
+      "section.9"
+    ],
+    "sec:curve": [
+      "1",
+      "1",
+      "section.1"
+    ],
+    "sec:joinplanes": [
+      "4",
+      "9",
+      "section.4"
+    ],
+    "surface": [
+      "19",
+      "41",
+      "section.19"
+    ],
+    "tails": [
+      "12",
+      "28",
+      "section.12"
+    ],
+    "tangent": [
+      "18",
+      "40",
+      "section.18"
+    ]
+  },
+  "pdf": "5254fc04415ebc87a6cc728b281727d243a804c1fef68a7c0e4d8f1c32aa2bb9",
+  "review": {
+    "items": {
+      "66:c_\\sigma^2@plasma": {
+        "reason": "the square of the constant in this row",
+        "row": 170
+      },
+      "70:A_{m_*}": {
+        "reason": "the amplitude with index one or two",
+        "row": 160
+      },
+      "70:A_{xy}": {
+        "reason": "an entry of the matrix defined in this row",
+        "row": 261
+      },
+      "70:B^c": {
+        "reason": "the complement of the event named in this row",
+        "row": 205
+      },
+      "70:B_R": {
+        "reason": "the box of this row taken at the stated radius",
+        "row": 33
+      },
+      "70:B_{10R}": {
+        "reason": "the box of this row taken at the stated radius",
+        "row": 33
+      },
+      "70:B_{11R}": {
+        "reason": "the box of this row taken at the stated radius",
+        "row": 33
+      },
+      "70:B_{12R}": {
+        "reason": "the box of this row taken at the stated radius",
+        "row": 33
+      },
+      "70:B_{20R}": {
+        "reason": "the box of this row taken at the stated radius",
+        "row": 33
+      },
+      "70:B_{2LR}": {
+        "reason": "the box of this row taken at the stated radius",
+        "row": 33
+      },
+      "70:B_{LR}": {
+        "reason": "the box of this row taken at the stated radius",
+        "row": 33
+      },
+      "70:B_{MR}": {
+        "reason": "the box of this row taken at the stated radius",
+        "row": 33
+      },
+      "70:C'": {
+        "reason": "another positive constant, or a decay rate, of the same kind",
+        "row": 49
+      },
+      "70:C'_\\Delta": {
+        "reason": "a second constant depending on the degree as in this row",
+        "row": 97
+      },
+      "70:C^{2k}": {
+        "reason": "another positive constant, or a decay rate, of the same kind",
+        "row": 49
+      },
+      "70:C_D": {
+        "reason": "another positive constant, or a decay rate, of the same kind",
+        "row": 49
+      },
+      "70:C_\\mu": {
+        "reason": "another positive constant, or a decay rate, of the same kind",
+        "row": 49
+      },
+      "70:C_f": {
+        "reason": "another positive constant, or a decay rate, of the same kind",
+        "row": 49
+      },
+      "70:C_k^2": {
+        "reason": "the square of the scaling limit in this row",
+        "row": 182
+      },
+      "70:C_{D,\\mu}": {
+        "reason": "another positive constant, or a decay rate, of the same kind",
+        "row": 49
+      },
+      "70:D_{ab'}": {
+        "reason": "the same covariance with another second vertex",
+        "row": 195
+      },
+      "70:D_{p_c}": {
+        "reason": "the same second moment scale taken at criticality",
+        "row": 34
+      },
+      "70:G_G": {
+        "reason": "the two point function of this row on the whole graph",
+        "row": 194
+      },
+      "70:J_e^{n_e}": {
+        "reason": "the coupling raised to the current multiplicity",
+        "row": 145
+      },
+      "70:J_{Yy}": {
+        "reason": "the couplings of this row at a particular bond",
+        "row": 196
+      },
+      "70:K^2": {
+        "reason": "a power of the planar coupling named in this row",
+        "row": 5
+      },
+      "70:K^3": {
+        "reason": "a power of the planar coupling named in this row",
+        "row": 5
+      },
+      "70:K^4": {
+        "reason": "a power of the planar coupling named in this row",
+        "row": 5
+      },
+      "70:K^5": {
+        "reason": "a power of the planar coupling named in this row",
+        "row": 5
+      },
+      "70:L_{Q_R}": {
+        "reason": "the log transform of this row on a square",
+        "row": 183
+      },
+      "70:N^2": {
+        "reason": "the second moment of the count in this row",
+        "row": 70
+      },
+      "70:O_\\rho": {
+        "reason": "order bound with the stated dependence of its constant",
+        "row": 101
+      },
+      "70:Q_1": {
+        "reason": "the unit square, a case of this row",
+        "row": 178
+      },
+      "70:R^2": {
+        "reason": "a power of the length scale named in this row",
+        "row": 40
+      },
+      "70:R^{-1/8}": {
+        "reason": "a power of the length scale named in this row",
+        "row": 40
+      },
+      "70:R^{-2}": {
+        "reason": "a power of the length scale named in this row",
+        "row": 40
+      },
+      "70:R^{15/8}": {
+        "reason": "a power of the length scale named in this row",
+        "row": 40
+      },
+      "70:R^{7/4}": {
+        "reason": "a power of the length scale named in this row",
+        "row": 40
+      },
+      "70:T^2": {
+        "reason": "a power of the window size in this row",
+        "row": 118
+      },
+      "70:T^{15/8}": {
+        "reason": "a power of the window size in this row",
+        "row": 118
+      },
+      "70:T^{7/4}": {
+        "reason": "a power of the window size in this row",
+        "row": 118
+      },
+      "70:U_k": {
+        "reason": "the set of this row taken at another index",
+        "row": 88
+      },
+      "70:V'": {
+        "reason": "a second potential of the class in this row",
+        "row": 223
+      },
+      "70:V_{\\rho\\cK}": {
+        "reason": "the kernel of this row at the stated coupling",
+        "row": 222
+      },
+      "70:X_0": {
+        "reason": "the overlap field of this row at zero coupling",
+        "row": 181
+      },
+      "70:Z_G^2": {
+        "reason": "square of the partition sum on the whole graph",
+        "row": 200
+      },
+      "70:\\E_\\rmdel": {
+        "reason": "expectation for the conditional law shown in the subscript",
+        "row": 104
+      },
+      "70:\\E_\\xi": {
+        "reason": "expectation for the conditional law shown in the subscript",
+        "row": 104
+      },
+      "70:\\Psi": {
+        "reason": "the overlap field of this row or its limit",
+        "row": 132
+      },
+      "70:\\Psi_{ij}": {
+        "reason": "the overlap field of this row or its limit",
+        "row": 132
+      },
+      "70:\\Z^2": {
+        "reason": "the integer lattice of this row in the stated dimension",
+        "row": 10
+      },
+      "70:\\Z^D": {
+        "reason": "the integer lattice of this row in the stated dimension",
+        "row": 10
+      },
+      "70:\\Z^s": {
+        "reason": "the integer lattice of this row in the stated dimension",
+        "row": 10
+      },
+      "70:\\arraystretch": {
+        "reason": "a table spacing command, not mathematical notation",
+        "row": 0
+      },
+      "70:\\delta_y": {
+        "reason": "the oscillation operator of this row at another site",
+        "row": 209
+      },
+      "70:\\epsilon_j": {
+        "reason": "integration points and signs bound inside one sum",
+        "row": 0
+      },
+      "70:\\lambda^2": {
+        "reason": "a power or exponential involving the argument in this row",
+        "row": 164
+      },
+      "70:\\lambda^p": {
+        "reason": "a power or exponential involving the argument in this row",
+        "row": 164
+      },
+      "70:\\lambda^{p-1}": {
+        "reason": "a power or exponential involving the argument in this row",
+        "row": 164
+      },
+      "70:\\mathcalF": {
+        "reason": "the letter of the function in this row, written with its layer set",
+        "row": 23
+      },
+      "70:\\mathcalF_S'": {
+        "reason": "derivative in the argument of the function in this row",
+        "row": 23
+      },
+      "70:\\mathcalF_\\Z": {
+        "reason": "the function of this row for the infinite stack",
+        "row": 23
+      },
+      "70:\\pi_{p_c}": {
+        "reason": "the same one arm probability taken at criticality",
+        "row": 32
+      },
+      "70:\\ra_B": {
+        "reason": "a finite volume expectation on the set shown",
+        "row": 109
+      },
+      "70:\\rho_j": {
+        "reason": "the coupling ratio of another layer type",
+        "row": 254
+      },
+      "70:\\sigma_a": {
+        "reason": "the Ising spin of this row at another site",
+        "row": 8
+      },
+      "70:\\sigma_b": {
+        "reason": "the Ising spin of this row at another site",
+        "row": 8
+      },
+      "70:\\sigma_y": {
+        "reason": "the Ising spin of this row at another site",
+        "row": 8
+      },
+      "70:\\sigma_z": {
+        "reason": "the Ising spin of this row at another site",
+        "row": 8
+      },
+      "70:\\sigma_{b'}": {
+        "reason": "the Ising spin of this row at another site",
+        "row": 8
+      },
+      "70:\\sigma_{x,0}": {
+        "reason": "the Ising spin of this row at another site",
+        "row": 8
+      },
+      "70:\\sigma_{x,i}": {
+        "reason": "the Ising spin of this row at another site",
+        "row": 8
+      },
+      "70:\\sigma_{x,j}": {
+        "reason": "the Ising spin of this row at another site",
+        "row": 8
+      },
+      "70:\\sigma_{z'}": {
+        "reason": "the Ising spin of this row at another site",
+        "row": 8
+      },
+      "70:\\tau_0": {
+        "reason": "a single component of the weak layer spins",
+        "row": 216
+      },
+      "70:\\tau_x": {
+        "reason": "a single component of the weak layer spins",
+        "row": 216
+      },
+      "70:\\tau_z": {
+        "reason": "a single component of the weak layer spins",
+        "row": 216
+      },
+      "70:\\varphi^4": {
+        "reason": "the name of a model inside a bibliography title",
+        "row": 0
+      },
+      "70:a^2": {
+        "reason": "a power of the mesh size named in this row",
+        "row": 20
+      },
+      "70:a^y": {
+        "reason": "the mesh size raised to the exponent in this row",
+        "row": 163
+      },
+      "70:a^{-1/8}": {
+        "reason": "a power of the mesh size named in this row",
+        "row": 20
+      },
+      "70:a^{-2}": {
+        "reason": "a power of the mesh size named in this row",
+        "row": 20
+      },
+      "70:a^{1/4}": {
+        "reason": "a power of the mesh size named in this row",
+        "row": 20
+      },
+      "70:a^{1/8}": {
+        "reason": "a power of the mesh size named in this row",
+        "row": 20
+      },
+      "70:a^{15/8}": {
+        "reason": "a power of the mesh size named in this row",
+        "row": 20
+      },
+      "70:a^{7/4}": {
+        "reason": "a power of the mesh size named in this row",
+        "row": 20
+      },
+      "70:a^{k/8}": {
+        "reason": "a power of the mesh size named in this row",
+        "row": 20
+      },
+      "70:b^2": {
+        "reason": "the square of the sum named in this row",
+        "row": 21
+      },
+      "70:b^p": {
+        "reason": "the constant of this row raised to a power",
+        "row": 165
+      },
+      "70:c'": {
+        "reason": "another positive constant, or a decay rate, of the same kind",
+        "row": 49
+      },
+      "70:c_\\delta": {
+        "reason": "another positive constant, or a decay rate, of the same kind",
+        "row": 49
+      },
+      "70:c_\\epsilon": {
+        "reason": "another positive constant, or a decay rate, of the same kind",
+        "row": 49
+      },
+      "70:d^2": {
+        "reason": "the square of the length named in this row",
+        "row": 113
+      },
+      "70:e^Y": {
+        "reason": "exponential of the deleted sum in this row",
+        "row": 150
+      },
+      "70:e^\\lambdaX": {
+        "reason": "a power or exponential involving the argument in this row",
+        "row": 164
+      },
+      "70:e^{-2J_e}": {
+        "reason": "the couplings of this row at a particular bond",
+        "row": 196
+      },
+      "70:e^{-2h}": {
+        "reason": "a power or exponential of the field in this row",
+        "row": 9
+      },
+      "70:e^{-c'\\|x-y\\|_\\infty}": {
+        "reason": "another positive constant, or a decay rate, of the same kind",
+        "row": 49
+      },
+      "70:e^{-c\\|x-y\\|_\\infty}": {
+        "reason": "another positive constant, or a decay rate, of the same kind",
+        "row": 49
+      },
+      "70:e^{-c_1D}": {
+        "reason": "another positive constant, or a decay rate, of the same kind",
+        "row": 49
+      },
+      "70:e^{-nd_\\delta}": {
+        "reason": "exponential of the collar constant in this row",
+        "row": 126
+      },
+      "70:e^{2Y}": {
+        "reason": "exponential of the exponent named in this row",
+        "row": 122
+      },
+      "70:e^{\\mathrmif_R/R}": {
+        "reason": "a complex exponential of the rescaled test function",
+        "row": 192
+      },
+      "70:f^2": {
+        "reason": "the test function of this row, indexed or squared",
+        "row": 133
+      },
+      "70:f_{ij}": {
+        "reason": "the test function of this row, indexed or squared",
+        "row": 133
+      },
+      "70:h^{-8/15}": {
+        "reason": "a power or exponential of the field in this row",
+        "row": 9
+      },
+      "70:h^{1/15}": {
+        "reason": "a power or exponential of the field in this row",
+        "row": 9
+      },
+      "70:h^{16/15}": {
+        "reason": "a power or exponential of the field in this row",
+        "row": 9
+      },
+      "70:k^2": {
+        "reason": "the square of the integer named in this row",
+        "row": 67
+      },
+      "70:l^2": {
+        "reason": "a power of the block side in this row",
+        "row": 119
+      },
+      "70:l^{15/8}": {
+        "reason": "a power of the block side in this row",
+        "row": 119
+      },
+      "70:m_{\\xi'}": {
+        "reason": "the quantity of this row for a coarser partition",
+        "row": 204
+      },
+      "70:p''": {
+        "reason": "second derivative of the pressure in this row",
+        "row": 172
+      },
+      "70:r^2": {
+        "reason": "a power of the radius named in this row",
+        "row": 35
+      },
+      "70:r^{-1/4}": {
+        "reason": "a power of the radius named in this row",
+        "row": 35
+      },
+      "70:r^{-1/8}": {
+        "reason": "a power of the radius named in this row",
+        "row": 35
+      },
+      "70:r^{7/4}": {
+        "reason": "a power of the radius named in this row",
+        "row": 35
+      },
+      "70:r_i": {
+        "reason": "one member of the sequence of radii in this row",
+        "row": 72
+      },
+      "70:r_{n-1}": {
+        "reason": "one member of the sequence of radii in this row",
+        "row": 72
+      },
+      "70:s^2": {
+        "reason": "a power of the field strength bound named in this row",
+        "row": 79
+      },
+      "70:s^3": {
+        "reason": "a power of the field strength bound named in this row",
+        "row": 79
+      },
+      "70:s_0": {
+        "reason": "one member of the sequence of points in this row",
+        "row": 90
+      },
+      "70:s_{j+1}": {
+        "reason": "one member of the sequence of points in this row",
+        "row": 90
+      },
+      "70:t^2": {
+        "reason": "a power of the scaled parameter named in this row",
+        "row": 24
+      },
+      "70:t^{1/15}": {
+        "reason": "a power of the scaled parameter named in this row",
+        "row": 24
+      },
+      "70:target-row-142@d:L790": {
+        "reason": "symbol is introduced in words or display at the linked passage",
+        "row": 142
+      },
+      "70:target-row-179@d:L1177": {
+        "reason": "symbol is introduced in words or display at the linked passage",
+        "row": 179
+      },
+      "70:target-row-198@d:L1310": {
+        "reason": "symbol is introduced in words or display at the linked passage",
+        "row": 198
+      },
+      "70:target-row-244@d:L1646": {
+        "reason": "symbol is introduced in words or display at the linked passage",
+        "row": 244
+      },
+      "70:target-row-30@d:L171": {
+        "reason": "symbol is introduced in words or display at the linked passage",
+        "row": 30
+      },
+      "70:target-row-31@d:L171": {
+        "reason": "symbol is introduced in words or display at the linked passage",
+        "row": 31
+      },
+      "70:u^2": {
+        "reason": "a power of the transverse coupling named in this row",
+        "row": 6
+      },
+      "70:u^4": {
+        "reason": "a power of the transverse coupling named in this row",
+        "row": 6
+      },
+      "70:u^d": {
+        "reason": "a power of the transverse coupling named in this row",
+        "row": 6
+      },
+      "70:u^r": {
+        "reason": "a power of the transverse coupling named in this row",
+        "row": 6
+      },
+      "70:u^{-1/14}": {
+        "reason": "a power of the transverse coupling named in this row",
+        "row": 6
+      },
+      "70:u^{-1/7}": {
+        "reason": "a power of the transverse coupling named in this row",
+        "row": 6
+      },
+      "70:u^{-4/7}": {
+        "reason": "a power of the transverse coupling named in this row",
+        "row": 6
+      },
+      "70:u^{1/14}": {
+        "reason": "a power of the transverse coupling named in this row",
+        "row": 6
+      },
+      "70:u^{15/14}": {
+        "reason": "a power of the transverse coupling named in this row",
+        "row": 6
+      },
+      "70:u^{2r}": {
+        "reason": "a power of the transverse coupling named in this row",
+        "row": 6
+      },
+      "70:u^{4d/7}": {
+        "reason": "a power of the transverse coupling named in this row",
+        "row": 6
+      },
+      "70:u^{8/7}": {
+        "reason": "a power of the transverse coupling named in this row",
+        "row": 6
+      },
+      "70:u^{w_e}": {
+        "reason": "a power of the transverse coupling named in this row",
+        "row": 6
+      },
+      "70:v^2": {
+        "reason": "the square of the coupling named in this row",
+        "row": 42
+      },
+      "70:v^{-4/7}": {
+        "reason": "a power of the effective transverse strength in this row",
+        "row": 106
+      },
+      "70:v^{1/7}": {
+        "reason": "a power of the effective transverse strength in this row",
+        "row": 106
+      },
+      "70:v^{8/7}": {
+        "reason": "a power of the effective transverse strength in this row",
+        "row": 106
+      },
+      "70:x^2": {
+        "reason": "the square of the hyperbolic tangent in this row",
+        "row": 253
+      },
+      "70:x_1": {
+        "reason": "integration points and signs bound inside one sum",
+        "row": 0
+      },
+      "70:x_i": {
+        "reason": "integration points and signs bound inside one sum",
+        "row": 0
+      },
+      "70:x_j": {
+        "reason": "integration points and signs bound inside one sum",
+        "row": 0
+      },
+      "70:x_k": {
+        "reason": "integration points and signs bound inside one sum",
+        "row": 0
+      },
+      "70:z'": {
+        "reason": "the planar coordinate of a second vertex",
+        "row": 2
+      }
+    },
+    "source": "7f188cd5872073622e3fef53f3d2fd6da3cd0e02d6326131ca69a63a9e370bc4"
+  },
+  "source": "7f188cd5872073622e3fef53f3d2fd6da3cd0e02d6326131ca69a63a9e370bc4",
+  "version": "1.0"
+}

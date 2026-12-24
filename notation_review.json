@@ -1,0 +1,621 @@
+{
+ "source": "7f188cd5872073622e3fef53f3d2fd6da3cd0e02d6326131ca69a63a9e370bc4",
+ "items": {
+  "70:target-row-30@d:L171": {
+   "row": 30,
+   "reason": "symbol is introduced in words or display at the linked passage"
+  },
+  "70:target-row-31@d:L171": {
+   "row": 31,
+   "reason": "symbol is introduced in words or display at the linked passage"
+  },
+  "70:target-row-142@d:L790": {
+   "row": 142,
+   "reason": "symbol is introduced in words or display at the linked passage"
+  },
+  "70:target-row-179@d:L1177": {
+   "row": 179,
+   "reason": "symbol is introduced in words or display at the linked passage"
+  },
+  "70:target-row-198@d:L1310": {
+   "row": 198,
+   "reason": "symbol is introduced in words or display at the linked passage"
+  },
+  "70:target-row-244@d:L1646": {
+   "row": 244,
+   "reason": "symbol is introduced in words or display at the linked passage"
+  },
+  "66:c_\\sigma^2@plasma": {
+   "row": 170,
+   "reason": "the square of the constant in this row"
+  },
+  "70:u^{1/14}": {
+   "row": 6,
+   "reason": "a power of the transverse coupling named in this row"
+  },
+  "70:u^4": {
+   "row": 6,
+   "reason": "a power of the transverse coupling named in this row"
+  },
+  "70:\\Z^2": {
+   "row": 10,
+   "reason": "the integer lattice of this row in the stated dimension"
+  },
+  "70:\\Z^s": {
+   "row": 10,
+   "reason": "the integer lattice of this row in the stated dimension"
+  },
+  "70:\\sigma_y": {
+   "row": 8,
+   "reason": "the Ising spin of this row at another site"
+  },
+  "70:h^{1/15}": {
+   "row": 9,
+   "reason": "a power or exponential of the field in this row"
+  },
+  "70:b^2": {
+   "row": 21,
+   "reason": "the square of the sum named in this row"
+  },
+  "70:h^{16/15}": {
+   "row": 9,
+   "reason": "a power or exponential of the field in this row"
+  },
+  "70:a^{15/8}": {
+   "row": 20,
+   "reason": "a power of the mesh size named in this row"
+  },
+  "70:a^2": {
+   "row": 20,
+   "reason": "a power of the mesh size named in this row"
+  },
+  "70:\\mathcalF_S'": {
+   "row": 23,
+   "reason": "derivative in the argument of the function in this row"
+  },
+  "70:u^{4d/7}": {
+   "row": 6,
+   "reason": "a power of the transverse coupling named in this row"
+  },
+  "70:u^{2r}": {
+   "row": 6,
+   "reason": "a power of the transverse coupling named in this row"
+  },
+  "70:\\mathcalF_\\Z": {
+   "row": 23,
+   "reason": "the function of this row for the infinite stack"
+  },
+  "70:u^{8/7}": {
+   "row": 6,
+   "reason": "a power of the transverse coupling named in this row"
+  },
+  "70:R^{7/4}": {
+   "row": 40,
+   "reason": "a power of the length scale named in this row"
+  },
+  "70:r^2": {
+   "row": 35,
+   "reason": "a power of the radius named in this row"
+  },
+  "70:r^{-1/8}": {
+   "row": 35,
+   "reason": "a power of the radius named in this row"
+  },
+  "70:r^{7/4}": {
+   "row": 35,
+   "reason": "a power of the radius named in this row"
+  },
+  "70:r^{-1/4}": {
+   "row": 35,
+   "reason": "a power of the radius named in this row"
+  },
+  "70:\\pi_{p_c}": {
+   "row": 32,
+   "reason": "the same one arm probability taken at criticality"
+  },
+  "70:N^2": {
+   "row": 70,
+   "reason": "the second moment of the count in this row"
+  },
+  "70:C'": {
+   "row": 49,
+   "reason": "another positive constant, or a decay rate, of the same kind"
+  },
+  "70:c'": {
+   "row": 49,
+   "reason": "another positive constant, or a decay rate, of the same kind"
+  },
+  "70:B_{20R}": {
+   "row": 33,
+   "reason": "the box of this row taken at the stated radius"
+  },
+  "70:B_{10R}": {
+   "row": 33,
+   "reason": "the box of this row taken at the stated radius"
+  },
+  "70:r_{n-1}": {
+   "row": 72,
+   "reason": "one member of the sequence of radii in this row"
+  },
+  "70:k^2": {
+   "row": 67,
+   "reason": "the square of the integer named in this row"
+  },
+  "70:R^2": {
+   "row": 40,
+   "reason": "a power of the length scale named in this row"
+  },
+  "70:B_{11R}": {
+   "row": 33,
+   "reason": "the box of this row taken at the stated radius"
+  },
+  "70:r_i": {
+   "row": 72,
+   "reason": "one member of the sequence of radii in this row"
+  },
+  "70:B_{12R}": {
+   "row": 33,
+   "reason": "the box of this row taken at the stated radius"
+  },
+  "70:U_k": {
+   "row": 88,
+   "reason": "the set of this row taken at another index"
+  },
+  "70:s_{j+1}": {
+   "row": 90,
+   "reason": "one member of the sequence of points in this row"
+  },
+  "70:s_0": {
+   "row": 90,
+   "reason": "one member of the sequence of points in this row"
+  },
+  "70:u^{-4/7}": {
+   "row": 6,
+   "reason": "a power of the transverse coupling named in this row"
+  },
+  "70:u^{15/14}": {
+   "row": 6,
+   "reason": "a power of the transverse coupling named in this row"
+  },
+  "70:h^{-8/15}": {
+   "row": 9,
+   "reason": "a power or exponential of the field in this row"
+  },
+  "70:v^{-4/7}": {
+   "row": 106,
+   "reason": "a power of the effective transverse strength in this row"
+  },
+  "70:v^{8/7}": {
+   "row": 106,
+   "reason": "a power of the effective transverse strength in this row"
+  },
+  "70:C'_\\Delta": {
+   "row": 97,
+   "reason": "a second constant depending on the degree as in this row"
+  },
+  "70:v^{1/7}": {
+   "row": 106,
+   "reason": "a power of the effective transverse strength in this row"
+  },
+  "70:z'": {
+   "row": 2,
+   "reason": "the planar coordinate of a second vertex"
+  },
+  "70:R^{15/8}": {
+   "row": 40,
+   "reason": "a power of the length scale named in this row"
+  },
+  "70:B_R": {
+   "row": 33,
+   "reason": "the box of this row taken at the stated radius"
+  },
+  "70:t^{1/15}": {
+   "row": 24,
+   "reason": "a power of the scaled parameter named in this row"
+  },
+  "70:u^{-1/14}": {
+   "row": 6,
+   "reason": "a power of the transverse coupling named in this row"
+  },
+  "70:u^{-1/7}": {
+   "row": 6,
+   "reason": "a power of the transverse coupling named in this row"
+  },
+  "70:\\sigma_{x,i}": {
+   "row": 8,
+   "reason": "the Ising spin of this row at another site"
+  },
+  "70:\\sigma_{x,j}": {
+   "row": 8,
+   "reason": "the Ising spin of this row at another site"
+  },
+  "70:e^{2Y}": {
+   "row": 122,
+   "reason": "exponential of the exponent named in this row"
+  },
+  "70:l^{15/8}": {
+   "row": 119,
+   "reason": "a power of the block side in this row"
+  },
+  "70:T^{15/8}": {
+   "row": 118,
+   "reason": "a power of the window size in this row"
+  },
+  "70:T^{7/4}": {
+   "row": 118,
+   "reason": "a power of the window size in this row"
+  },
+  "70:x_j": {
+   "row": 0,
+   "reason": "integration points and signs bound inside one sum"
+  },
+  "70:d^2": {
+   "row": 113,
+   "reason": "the square of the length named in this row"
+  },
+  "70:x_1": {
+   "row": 0,
+   "reason": "integration points and signs bound inside one sum"
+  },
+  "70:x_k": {
+   "row": 0,
+   "reason": "integration points and signs bound inside one sum"
+  },
+  "70:e^{-nd_\\delta}": {
+   "row": 126,
+   "reason": "exponential of the collar constant in this row"
+  },
+  "70:c_\\delta": {
+   "row": 49,
+   "reason": "another positive constant, or a decay rate, of the same kind"
+  },
+  "70:l^2": {
+   "row": 119,
+   "reason": "a power of the block side in this row"
+  },
+  "70:T^2": {
+   "row": 118,
+   "reason": "a power of the window size in this row"
+  },
+  "70:e^{-2h}": {
+   "row": 9,
+   "reason": "a power or exponential of the field in this row"
+  },
+  "70:a^{7/4}": {
+   "row": 20,
+   "reason": "a power of the mesh size named in this row"
+  },
+  "70:\\Psi": {
+   "row": 132,
+   "reason": "the overlap field of this row or its limit"
+  },
+  "70:C^{2k}": {
+   "row": 49,
+   "reason": "another positive constant, or a decay rate, of the same kind"
+  },
+  "70:a^{-1/8}": {
+   "row": 20,
+   "reason": "a power of the mesh size named in this row"
+  },
+  "70:a^{k/8}": {
+   "row": 20,
+   "reason": "a power of the mesh size named in this row"
+  },
+  "70:a^{-2}": {
+   "row": 20,
+   "reason": "a power of the mesh size named in this row"
+  },
+  "70:f_{ij}": {
+   "row": 133,
+   "reason": "the test function of this row, indexed or squared"
+  },
+  "70:\\Psi_{ij}": {
+   "row": 132,
+   "reason": "the overlap field of this row or its limit"
+  },
+  "70:J_e^{n_e}": {
+   "row": 145,
+   "reason": "the coupling raised to the current multiplicity"
+  },
+  "70:\\E_\\rmdel": {
+   "row": 104,
+   "reason": "expectation for the conditional law shown in the subscript"
+  },
+  "70:e^Y": {
+   "row": 150,
+   "reason": "exponential of the deleted sum in this row"
+  },
+  "70:a^{1/4}": {
+   "row": 20,
+   "reason": "a power of the mesh size named in this row"
+  },
+  "70:a^{1/8}": {
+   "row": 20,
+   "reason": "a power of the mesh size named in this row"
+  },
+  "70:\\sigma_z": {
+   "row": 8,
+   "reason": "the Ising spin of this row at another site"
+  },
+  "70:\\sigma_{z'}": {
+   "row": 8,
+   "reason": "the Ising spin of this row at another site"
+  },
+  "70:\\ra_B": {
+   "row": 109,
+   "reason": "a finite volume expectation on the set shown"
+  },
+  "70:B_{MR}": {
+   "row": 33,
+   "reason": "the box of this row taken at the stated radius"
+  },
+  "70:B_{LR}": {
+   "row": 33,
+   "reason": "the box of this row taken at the stated radius"
+  },
+  "70:D_{p_c}": {
+   "row": 34,
+   "reason": "the same second moment scale taken at criticality"
+  },
+  "70:B_{2LR}": {
+   "row": 33,
+   "reason": "the box of this row taken at the stated radius"
+  },
+  "70:\\mathcalF": {
+   "row": 23,
+   "reason": "the letter of the function in this row, written with its layer set"
+  },
+  "70:\\arraystretch": {
+   "row": 0,
+   "reason": "a table spacing command, not mathematical notation"
+  },
+  "70:e^\\lambdaX": {
+   "row": 164,
+   "reason": "a power or exponential involving the argument in this row"
+  },
+  "70:\\lambda^p": {
+   "row": 164,
+   "reason": "a power or exponential involving the argument in this row"
+  },
+  "70:a^y": {
+   "row": 163,
+   "reason": "the mesh size raised to the exponent in this row"
+  },
+  "70:C_f": {
+   "row": 49,
+   "reason": "another positive constant, or a decay rate, of the same kind"
+  },
+  "70:A_{m_*}": {
+   "row": 160,
+   "reason": "the amplitude with index one or two"
+  },
+  "70:b^p": {
+   "row": 165,
+   "reason": "the constant of this row raised to a power"
+  },
+  "70:\\lambda^{p-1}": {
+   "row": 164,
+   "reason": "a power or exponential involving the argument in this row"
+  },
+  "70:x_i": {
+   "row": 0,
+   "reason": "integration points and signs bound inside one sum"
+  },
+  "70:\\epsilon_j": {
+   "row": 0,
+   "reason": "integration points and signs bound inside one sum"
+  },
+  "70:C_k^2": {
+   "row": 182,
+   "reason": "the square of the scaling limit in this row"
+  },
+  "70:X_0": {
+   "row": 181,
+   "reason": "the overlap field of this row at zero coupling"
+  },
+  "70:v^2": {
+   "row": 42,
+   "reason": "the square of the coupling named in this row"
+  },
+  "70:L_{Q_R}": {
+   "row": 183,
+   "reason": "the log transform of this row on a square"
+  },
+  "70:\\sigma_{x,0}": {
+   "row": 8,
+   "reason": "the Ising spin of this row at another site"
+  },
+  "70:Q_1": {
+   "row": 178,
+   "reason": "the unit square, a case of this row"
+  },
+  "70:R^{-2}": {
+   "row": 40,
+   "reason": "a power of the length scale named in this row"
+  },
+  "70:p''": {
+   "row": 172,
+   "reason": "second derivative of the pressure in this row"
+  },
+  "70:t^2": {
+   "row": 24,
+   "reason": "a power of the scaled parameter named in this row"
+  },
+  "70:\\lambda^2": {
+   "row": 164,
+   "reason": "a power or exponential involving the argument in this row"
+  },
+  "70:e^{\\mathrmif_R/R}": {
+   "row": 192,
+   "reason": "a complex exponential of the rescaled test function"
+  },
+  "70:f^2": {
+   "row": 133,
+   "reason": "the test function of this row, indexed or squared"
+  },
+  "70:\\sigma_a": {
+   "row": 8,
+   "reason": "the Ising spin of this row at another site"
+  },
+  "70:\\sigma_b": {
+   "row": 8,
+   "reason": "the Ising spin of this row at another site"
+  },
+  "70:G_G": {
+   "row": 194,
+   "reason": "the two point function of this row on the whole graph"
+  },
+  "70:J_{Yy}": {
+   "row": 196,
+   "reason": "the couplings of this row at a particular bond"
+  },
+  "70:Z_G^2": {
+   "row": 200,
+   "reason": "square of the partition sum on the whole graph"
+  },
+  "70:e^{-2J_e}": {
+   "row": 196,
+   "reason": "the couplings of this row at a particular bond"
+  },
+  "70:m_{\\xi'}": {
+   "row": 204,
+   "reason": "the quantity of this row for a coarser partition"
+  },
+  "70:B^c": {
+   "row": 205,
+   "reason": "the complement of the event named in this row"
+  },
+  "70:\\E_\\xi": {
+   "row": 104,
+   "reason": "expectation for the conditional law shown in the subscript"
+  },
+  "70:\\delta_y": {
+   "row": 209,
+   "reason": "the oscillation operator of this row at another site"
+  },
+  "70:\\sigma_{b'}": {
+   "row": 8,
+   "reason": "the Ising spin of this row at another site"
+  },
+  "70:C_\\mu": {
+   "row": 49,
+   "reason": "another positive constant, or a decay rate, of the same kind"
+  },
+  "70:D_{ab'}": {
+   "row": 195,
+   "reason": "the same covariance with another second vertex"
+  },
+  "70:\\tau_x": {
+   "row": 216,
+   "reason": "a single component of the weak layer spins"
+  },
+  "70:e^{-c\\|x-y\\|_\\infty}": {
+   "row": 49,
+   "reason": "another positive constant, or a decay rate, of the same kind"
+  },
+  "70:s^2": {
+   "row": 79,
+   "reason": "a power of the field strength bound named in this row"
+  },
+  "70:e^{-c'\\|x-y\\|_\\infty}": {
+   "row": 49,
+   "reason": "another positive constant, or a decay rate, of the same kind"
+  },
+  "70:e^{-c_1D}": {
+   "row": 49,
+   "reason": "another positive constant, or a decay rate, of the same kind"
+  },
+  "70:s^3": {
+   "row": 79,
+   "reason": "a power of the field strength bound named in this row"
+  },
+  "70:\\tau_0": {
+   "row": 216,
+   "reason": "a single component of the weak layer spins"
+  },
+  "70:\\tau_z": {
+   "row": 216,
+   "reason": "a single component of the weak layer spins"
+  },
+  "70:u^2": {
+   "row": 6,
+   "reason": "a power of the transverse coupling named in this row"
+  },
+  "70:V_{\\rho\\cK}": {
+   "row": 222,
+   "reason": "the kernel of this row at the stated coupling"
+  },
+  "70:O_\\rho": {
+   "row": 101,
+   "reason": "order bound with the stated dependence of its constant"
+  },
+  "70:\\Z^D": {
+   "row": 10,
+   "reason": "the integer lattice of this row in the stated dimension"
+  },
+  "70:c_\\epsilon": {
+   "row": 49,
+   "reason": "another positive constant, or a decay rate, of the same kind"
+  },
+  "70:C_D": {
+   "row": 49,
+   "reason": "another positive constant, or a decay rate, of the same kind"
+  },
+  "70:V'": {
+   "row": 223,
+   "reason": "a second potential of the class in this row"
+  },
+  "70:C_{D,\\mu}": {
+   "row": 49,
+   "reason": "another positive constant, or a decay rate, of the same kind"
+  },
+  "70:K^3": {
+   "row": 5,
+   "reason": "a power of the planar coupling named in this row"
+  },
+  "70:K^4": {
+   "row": 5,
+   "reason": "a power of the planar coupling named in this row"
+  },
+  "70:K^5": {
+   "row": 5,
+   "reason": "a power of the planar coupling named in this row"
+  },
+  "70:K^2": {
+   "row": 5,
+   "reason": "a power of the planar coupling named in this row"
+  },
+  "70:x^2": {
+   "row": 253,
+   "reason": "the square of the hyperbolic tangent in this row"
+  },
+  "70:u^{w_e}": {
+   "row": 6,
+   "reason": "a power of the transverse coupling named in this row"
+  },
+  "70:A_{xy}": {
+   "row": 261,
+   "reason": "an entry of the matrix defined in this row"
+  },
+  "70:u^d": {
+   "row": 6,
+   "reason": "a power of the transverse coupling named in this row"
+  },
+  "70:\\rho_j": {
+   "row": 254,
+   "reason": "the coupling ratio of another layer type"
+  },
+  "70:u^r": {
+   "row": 6,
+   "reason": "a power of the transverse coupling named in this row"
+  },
+  "70:R^{-1/8}": {
+   "row": 40,
+   "reason": "a power of the length scale named in this row"
+  },
+  "70:\\varphi^4": {
+   "row": 0,
+   "reason": "the name of a model inside a bibliography title"
+  }
+ }
+}
